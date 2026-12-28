@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "afterpac"
 version = "1.0.0"
-description = "Read-only Arch Linux CLI that maps the last completed pacman -Syu to upstream release notes."
+description = "Review the last pacman upgrade, upstream release notes and local system checks in the terminal."
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{ name = "Siddid Pandey", email = "qvostwon@gmail.com" }]

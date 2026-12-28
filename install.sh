@@ -4,6 +4,14 @@ set -euo pipefail
 PREFIX="${XDG_DATA_HOME:-$HOME/.local/share}/afterpac"
 BIN_DIR="${HOME}/.local/bin"
 
+if [[ "${1:-}" == "--help" || "${1:-}" == "-h" ]]; then
+  printf 'Usage: ./install.sh [--uninstall]\n\n'
+  printf 'Install afterpac in %s and link it in %s.\n' "$PREFIX" "$BIN_DIR"
+  printf 'Use --uninstall to remove that installation.\n\n'
+  printf ':: Siddid Pandey  ·  github.com/qvost/afterpac\n'
+  exit 0
+fi
+
 if [[ "${1:-}" == "--uninstall" ]]; then
   rm -f "$BIN_DIR/afterpac"
   rm -rf "$PREFIX"
@@ -20,3 +28,6 @@ chmod +x "$PREFIX/afterpac"
 ln -sf "$PREFIX/afterpac" "$BIN_DIR/afterpac"
 
 echo "Installed afterpac to $BIN_DIR/afterpac"
+if [[ -t 1 && -z "${NO_COLOR+x}" && "${TERM:-}" != dumb ]]; then
+  printf '\033[1;36m::\033[0m Run \033[1mafterpac -i\033[0m to review your last upgrade.\n'
+fi
