@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "afterpac"
+version = "1.0.0"
+description = "Read-only Arch Linux CLI that maps the last completed pacman -Syu to upstream release notes."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Siddid Pandey", email = "qvostwon@gmail.com" }]
+
+[project.scripts]
+afterpac = "afterpac_cli.cli:main"
+
+[tool.setuptools]
+packages = ["afterpac_cli"]
+
+[tool.setuptools.package-data]
+afterpac_cli = ["releases.json"]
