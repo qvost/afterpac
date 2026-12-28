@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-12-24",
+  "packages": {
+    "bat": {
+      "source": "https://github.com/sharkdp/bat/releases",
+      "releases": {
+        "0.25.0": "https://github.com/sharkdp/bat/releases/tag/v0.25.0",
+        "0.26.0": "https://github.com/sharkdp/bat/releases/tag/v0.26.0",
+        "0.27.0": "https://github.com/sharkdp/bat/releases/tag/v0.27.0"
+      }
+    },
+    "mesa": {
+      "source": "https://docs.mesa3d.org/relnotes.html",
+      "releases": {
+        "25.0.0": "https://docs.mesa3d.org/relnotes/25.0.0.html",
+        "25.1.0": "https://docs.mesa3d.org/relnotes/25.1.0.html"
+      }
+    },
+    "tmux": {
+      "source": "https://github.com/tmux/tmux/releases",
+      "releases": {
+        "3.7a": "https://github.com/tmux/tmux/releases/tag/3.7a",
+        "3.7b": "https://github.com/tmux/tmux/releases/tag/3.7b"
+      }
+    }
+  }
+}
