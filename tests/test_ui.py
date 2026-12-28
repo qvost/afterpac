@@ -46,7 +46,7 @@ class OutputTests(unittest.TestCase):
     def test_redirect_no_color_and_plain_keep_the_same_report(self):
         plain = render("--plain")
         self.assertIn("bat  0.25.0-1 -> 0.26.0-1", plain)
-        self.assertNotIn("Siddid", plain)
+        self.assertNotIn("qvost", plain)
         self.assertNotIn("\033", plain)
         self.assertEqual(plain, render(no_color=True))
         self.assertEqual(plain, self.cli(*ARGS).stdout)
@@ -54,17 +54,17 @@ class OutputTests(unittest.TestCase):
 
     def test_tty_summary_and_footer(self):
         output = render()
-        for expected in ("\033[", "╭", "█", "3 release notes", "1 coverage gap", "Siddid Pandey",
+        for expected in ("\033[", "╭", "█", "3 release notes", "1 coverage gap", "by qvost",
                          "github.com/qvost/afterpac", "11:12:07", "Skipped 2", "bat/releases/tag/v0.26.0"):
             self.assertIn(expected, output)
         self.assertNotIn("On this machine", output)
-        self.assertIn("Siddid Pandey", self.cli("--help").stdout)
-        self.assertNotIn("Siddid", self.cli("--plain", "--help").stdout)
-        self.assertNotIn("Siddid", self.cli("--json", "--help").stdout)
+        self.assertIn("by qvost", self.cli("--help").stdout)
+        self.assertNotIn("qvost", self.cli("--plain", "--help").stdout)
+        self.assertNotIn("qvost", self.cli("--json", "--help").stdout)
 
     def test_json_preserves_transaction_coverage_and_null_versions(self):
         output = render("--json")
-        self.assertNotIn("Siddid", output)
+        self.assertNotIn("qvost", output)
         self.assertNotIn("\033", output)
         data = json.loads(output)
         self.assertEqual(data["later_incomplete"], 2)

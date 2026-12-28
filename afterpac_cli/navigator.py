@@ -10,6 +10,7 @@ from .checks import config_diff
 from .report import Report, count, printable
 from .terminal import (
     ACTIONS,
+    BYLINE,
     COLORS,
     CREDIT,
     STATUS,
@@ -295,7 +296,7 @@ def screen(nav: Navigator, size: int, height: int) -> tuple[list[Row], int, int]
         keys = "Esc back   ? help   q quit" if nav.inspecting or nav.help else "Tab   /   Enter   ?   q quit"
     if cells(keys) > size:
         keys = "? help   q quit"
-    credit = CREDIT if len(CREDIT) + len(position) + 4 <= size else "Siddid Pandey"
+    credit = CREDIT if len(CREDIT) + len(position) + 4 <= size else BYLINE
     footer = [("accent", ":: "), ("muted", credit)]
     commands = []
     for hint in keys.split("   "):

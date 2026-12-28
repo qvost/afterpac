@@ -8,7 +8,7 @@ if [[ "${1:-}" == "--help" || "${1:-}" == "-h" ]]; then
   printf 'Usage: ./install.sh [--uninstall]\n\n'
   printf 'Install afterpac in %s and link it in %s.\n' "$PREFIX" "$BIN_DIR"
   printf 'Use --uninstall to remove that installation.\n\n'
-  printf ':: Siddid Pandey  ·  github.com/qvost/afterpac\n'
+  printf ':: by qvost  ·  github.com/qvost/afterpac\n'
   exit 0
 fi
 

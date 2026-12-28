@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Review the last pacman upgrade, upstream release notes and local system checks in the terminal."
 readme = "README.md"
 requires-python = ">=3.10"
-authors = [{ name = "Siddid Pandey", email = "qvostwon@gmail.com" }]
+authors = [{ name = "qvost", email = "qvostwon@gmail.com" }]
 
 [project.scripts]
 afterpac = "afterpac_cli.cli:main"

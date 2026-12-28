@@ -88,4 +88,4 @@ Try the sample without reading your system log, then run the offline tests.
 python3 -B -m unittest discover -v
 ```
 
-[afterpac](https://github.com/qvost/afterpac) by Siddid Pandey
+[afterpac](https://github.com/qvost/afterpac) by qvost

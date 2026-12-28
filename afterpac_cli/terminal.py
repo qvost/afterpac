@@ -7,7 +7,8 @@ from datetime import datetime
 
 from .report import Package, Report, count, printable
 
-CREDIT = "Siddid Pandey  ·  github.com/qvost/afterpac"
+BYLINE = "by qvost"
+CREDIT = f"{BYLINE}  ·  github.com/qvost/afterpac"
 Row = list[tuple[str, str]]
 # xterm palette index, basic terminal fallback
 COLORS = {
